@@ -1,8 +1,8 @@
 - type: MESSAGE
  message:
  type: RECURSIVE_RESPONSE
- query_time: !!timestamp 2026-11-28T20:10:31.378Z
- response_time: !!timestamp 2026-11-28T20:10:31.400Z
+ query_time: !!timestamp 2026-11-29T02:16:13.886Z
+ response_time: !!timestamp 2026-11-29T02:16:13.925Z
  message_size: 709b
  socket_family: INET
  socket_protocol: TCP
@@ -13,7 +13,7 @@
  response_message_data:
  opcode: QUERY
  status: NXDOMAIN
- id: 49233
+ id: 27494
  flags: qr rd ra ad
  QUESTION: 1
  ANSWER: 0
