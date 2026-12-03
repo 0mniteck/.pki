@@ -1,19 +1,19 @@
 - type: MESSAGE
  message:
  type: RECURSIVE_RESPONSE
- query_time: !!timestamp 2026-12-03T14:16:19.351Z
- response_time: !!timestamp 2026-12-03T14:16:19.431Z
+ query_time: !!timestamp 2026-12-03T20:13:27.229Z
+ response_time: !!timestamp 2026-12-03T20:13:27.287Z
  message_size: 198b
  socket_family: INET
  socket_protocol: TCP
- response_address: "1.1.1.1"
+ response_address: "1.0.0.1"
  response_port: 443
  query_address: "0.0.0.0"
  query_port: 0
  response_message_data:
  opcode: QUERY
  status: NOERROR
- id: 24154
+ id: 14799
  flags: qr rd ra ad
  QUESTION: 1
  ANSWER: 0
@@ -28,4 +28,4 @@
  - 'xn--y9aq2bc.com. IN SIG'
  AUTHORITY_SECTION:
  - 'xn--y9aq2bc.com. 300 IN NSEC *.xn--y9aq2bc.com. A NS SOA KEY AAAA RRSIG NSEC DNSKEY CAA'
- - 'xn--y9aq2bc.com. 300 IN RRSIG NSEC 13 2 300 20261205141619 20261201141619 3551 xn--y9aq2bc.com. xTeYsiJ5UpfkpMA8duEXLgyKsRPT7XrjjNymjWsZiYGcMHrQAAP2q5Tq 7wcn98t+atNK7jPRC5X4vP3WbRCsIw=='
+ - 'xn--y9aq2bc.com. 300 IN RRSIG NSEC 13 2 300 20261205201323 20261201201323 3551 xn--y9aq2bc.com. lGyo63sI66ailKAzVvVg9nkXiT6aGthcY8Ka1KPY1dvg4GsJjUVy9yAe LK/DDQO3OcYQVM53/Uahy/OwHYzbsA=='
