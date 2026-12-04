@@ -21,7 +21,7 @@ Successfully fetched and checked validity for docker.com
  --> +post_quantum
 7:
 Successfully fetched and checked validity for docker.io
-
+ --> +post_quantum
 8:
 Successfully fetched and checked validity for github.com
  --> +etag
