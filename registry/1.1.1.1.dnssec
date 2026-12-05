@@ -1,19 +1,19 @@
 - type: MESSAGE
  message:
  type: RECURSIVE_RESPONSE
- query_time: !!timestamp 2026-12-05T02:15:42.371Z
- response_time: !!timestamp 2026-12-05T02:15:42.426Z
+ query_time: !!timestamp 2026-12-05T08:13:08.384Z
+ response_time: !!timestamp 2026-12-05T08:13:08.399Z
  message_size: 709b
  socket_family: INET
  socket_protocol: TCP
- response_address: "1.0.0.1"
+ response_address: "1.1.1.1"
  response_port: 443
  query_address: "0.0.0.0"
  query_port: 0
  response_message_data:
  opcode: QUERY
  status: NXDOMAIN
- id: 42510
+ id: 57853
  flags: qr rd ra ad
  QUESTION: 1
  ANSWER: 0
@@ -27,7 +27,7 @@
  QUESTION_SECTION:
  - '1.1.1.1. IN SIG'
  AUTHORITY_SECTION:
- - '. 86400 IN SOA a.root-servers.net. nstld.verisign-grs.com. 2026120402 1800 900 604800 86400'
- - '. 86400 IN RRSIG SOA 8 0 86400 20261217200000 20261204190000 8763 . O+hTi6MR3zZ2red5TLqLY9hDpHA/ZvevZwrWQQ1sWrSmVlC6HnoYqyxa xn9tKIHDiTMCdhn2N1IL73NpVjEKCbk/5jJctYkepQguLYyXCqLvyOPc SFzIY8RwUrsbxM2q5otFEbtWFkg8Vd5l0edtrQxXpJLIucIfPtpB3Nmx elB7hU73kfdoyHSNWm0PulmvJkk2CLm07e859h5W2AmnsbZEy0ViHBnc YOKlr2yxnxI8dyCAfCN1L79JKQK4Oelv0e7ZCUVoeszMOI2atumnKp1P GU3BdpzpLa4Yzc0E+3/eU9Rez4SxKRwefx9agjkqpCdlnENsdMODnOYR xywL1g=='
+ - '. 86400 IN SOA a.root-servers.net. nstld.verisign-grs.com. 2026120500 1800 900 604800 86400'
+ - '. 86400 IN RRSIG SOA 8 0 86400 20261218050000 20261205040000 8763 . jskVESyKwo0ajjvPvll0QSdiuy02HEluAc/eN/H+mjzWwSbZwZxGa5xZ h32gSs83ltRa21kVDceFu3nBYAIIs5A0pJ6Jf8Zrj65EicW0vxmLqhdR E0PJd4PwBXEjvIqVsonqCAPTDla+slOrTIhDnIiG9hGze0qRnYLCYN9S 8OuvC3gL10Wvav2YmJtGutDLFIGN/EEM7ONx3bc3bLTvhvh+iq/iaJ/8 2MJFe7/JTXVNFFzcFUYODLnjEGMou++fkwgpkLeAIixuhqNXEIFcYNys FvyNpR2UY9iY1EdhsW2BjCktNMdnHc0PEyga+L3g+WZ31BM08H2vm7ZI BDqEOQ=='
  - '. 86400 IN NSEC aaa. NS SOA RRSIG NSEC DNSKEY ZONEMD'
- - '. 86400 IN RRSIG NSEC 8 0 86400 20261217200000 20261204190000 8763 . e06q9Ui2rEZ6EpQ1kb5/a4jEnIjCw9PhMl071iL14BrXeNx1ZCwpMf9D +xRMZ00fCTmDUVYu6SFfd1YB5GL4+kaLLOcmoH0amwcShX9ybL5c1MaO dHo1vbbJ39a6B6T/jYl/LmNspa0cL0KRdhHq+srtV6oVYriybgAJSfiw WqPanjqQYvolLexm+EI+tJ0tujorQuVTipFHIxJ2ojvpz/p6KQ5kupCP nEfG0qk4Chkg56ip7i/98OrfIMz7erbihdXEnCQHUu+BzvLyfx+Smf/S sLIZu1/yogYBgBPTzy+7mBmNwwGhBaDMbtNK+PNj1TyoOFGSWXYaumQy xrhHOw=='
+ - '. 86400 IN RRSIG NSEC 8 0 86400 20261218050000 20261205040000 8763 . QQ2ivn/tI6sxzx2cPGHhwfqddbvStNb4uuk67siuJvBFhMhrfrpj2VFw 6F5EpIT3YG4BqQFTIJET9iKoF4i0Ci3CFtkNIBkcgn4HwWCubdFayobi MXO5hNONFziXE3F9ALnz+NTSJzgj848unMUbypockAFlD0AXEDYWhMWk du22qR4jWk0zGfeI/1P3Rcs77kJYUmz2YXF4Zh3VBaj9MgT7EUvNnyRM jay06UwbPydzb9o/PBftzfL9cMzHnl54OOG/jvyvNHhTeRn7nwD7zlPg uXSsn4pt3qyjcIuWm3K7JvezbHH2reVHhXinsOvaCcjXEOsOjzjheTsQ 4k2bGw=='
