@@ -1,8 +1,8 @@
 - type: MESSAGE
  message:
  type: RECURSIVE_RESPONSE
- query_time: !!timestamp 2026-12-07T08:17:43.222Z
- response_time: !!timestamp 2026-12-07T08:17:43.331Z
+ query_time: !!timestamp 2026-12-07T14:13:01.113Z
+ response_time: !!timestamp 2026-12-07T14:13:01.129Z
  message_size: 198b
  socket_family: INET
  socket_protocol: TCP
@@ -13,7 +13,7 @@
  response_message_data:
  opcode: QUERY
  status: NOERROR
- id: 37458
+ id: 267
  flags: qr rd ra ad
  QUESTION: 1
  ANSWER: 0
@@ -27,5 +27,5 @@
  QUESTION_SECTION:
  - 'xn--y9aq2bc.com. IN SIG'
  AUTHORITY_SECTION:
- - 'xn--y9aq2bc.com. 300 IN NSEC *.xn--y9aq2bc.com. A NS SOA KEY AAAA RRSIG NSEC DNSKEY CAA'
- - 'xn--y9aq2bc.com. 300 IN RRSIG NSEC 13 2 300 20261209081743 20261205081743 3551 xn--y9aq2bc.com. zO7fy7hCxDImvfvvGUJEWS3yj4HPKDtvEmv/Y9m66sclO7ueFxpPq0Mi w0gFWtlhaL8uBdOniaA/rYignICztQ=='
+ - 'xn--y9aq2bc.com. 297 IN NSEC *.xn--y9aq2bc.com. A NS SOA KEY AAAA RRSIG NSEC DNSKEY CAA'
+ - 'xn--y9aq2bc.com. 297 IN RRSIG NSEC 13 2 300 20261209141257 20261205141257 3551 xn--y9aq2bc.com. UIn6QGc/WA8n7H34BuigrcdXUVJTQELOZD/Jpeva/9WWmANml99f02e0 I7kbTtM+WjrBu4U2grzvIlmuWbkZHg=='
