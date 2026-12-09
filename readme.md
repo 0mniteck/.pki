@@ -11,8 +11,8 @@ adding into the `registry/` from the list stored in `index/index.csv` every 6 ho
 
 #### [Github Workflow](https://github.com/0mniteck/.pki/blob/main/.github/workflows/release.yml) - <sub><sub>[![Release](https://github.com/0mniteck/.pki/actions/workflows/release.yml/badge.svg)](https://github.com/0mniteck/.pki/actions/workflows/release.yml)</sub></sub>
 
-> #### Attestation Created - v0.0.901 Immutable Tag
-> - [https://github.com/0mniteck/.pki/attestations/78280096](https://github.com/0mniteck/.pki/attestations/78280096)
+> #### Attestation Created - v0.0.902 Immutable Tag
+> - [https://github.com/0mniteck/.pki/attestations/78423512](https://github.com/0mniteck/.pki/attestations/78423512)
 ##
 
 Auto generated statefile in `index/index.state` hold current available connections.
