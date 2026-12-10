@@ -1,22 +1,19 @@
-- type: DIG_ERROR
- message: |
- no servers could be reached
 - type: MESSAGE
  message:
  type: RECURSIVE_RESPONSE
- query_time: !!timestamp 2026-12-10T08:18:18.828Z
- response_time: !!timestamp 2026-12-10T08:18:18.867Z
+ query_time: !!timestamp 2026-12-10T14:14:21.647Z
+ response_time: !!timestamp 2026-12-10T14:14:21.670Z
  message_size: 198b
  socket_family: INET
  socket_protocol: TCP
- response_address: "1.1.1.1"
+ response_address: "1.0.0.1"
  response_port: 443
  query_address: "0.0.0.0"
  query_port: 0
  response_message_data:
  opcode: QUERY
  status: NOERROR
- id: 21751
+ id: 51294
  flags: qr rd ra ad
  QUESTION: 1
  ANSWER: 0
@@ -31,4 +28,4 @@
  - 'xn--y9aq2bc.com. IN SIG'
  AUTHORITY_SECTION:
  - 'xn--y9aq2bc.com. 300 IN NSEC *.xn--y9aq2bc.com. A NS SOA KEY AAAA RRSIG NSEC DNSKEY CAA'
- - 'xn--y9aq2bc.com. 300 IN RRSIG NSEC 13 2 300 20261212081818 20261208081818 3551 xn--y9aq2bc.com. bYxf8wOSA7gxHThVzQkLgUbg8jlH0QnkzgYtiXDBK5MYG5GwKrkJrJe1 Zn25tQLMoObVk/3zuKZUWNwZINAZiw=='
+ - 'xn--y9aq2bc.com. 300 IN RRSIG NSEC 13 2 300 20261212141421 20261208141421 3551 xn--y9aq2bc.com. gXMXGX1kZJLQvIbZD8qlw/AGN9khF6FTESSRnQ2a0w6Fc4i7YTyfRG5s /z9DTK+NVbnvu7OLvQuA1c4tVRb/jg=='
