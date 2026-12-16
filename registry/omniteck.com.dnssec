@@ -1,8 +1,8 @@
 - type: MESSAGE
  message:
  type: RECURSIVE_RESPONSE
- query_time: !!timestamp 2026-12-16T02:13:35.888Z
- response_time: !!timestamp 2026-12-16T02:13:36.196Z
+ query_time: !!timestamp 2026-12-16T08:15:51.297Z
+ response_time: !!timestamp 2026-12-16T08:15:51.409Z
  message_size: 189b
  socket_family: INET
  socket_protocol: TCP
@@ -13,7 +13,7 @@
  response_message_data:
  opcode: QUERY
  status: NOERROR
- id: 19332
+ id: 15445
  flags: qr rd ra ad
  QUESTION: 1
  ANSWER: 0
@@ -28,4 +28,4 @@
  - 'omniteck.com. IN SIG'
  AUTHORITY_SECTION:
  - 'omniteck.com. 300 IN NSEC *.omniteck.com. A NS SOA MX TXT RP AAAA RRSIG NSEC DNSKEY CAA'
- - 'omniteck.com. 300 IN RRSIG NSEC 13 2 300 20261218021335 20261214021335 1926 omniteck.com. +vXVVcVJ109JivxQsBcSwb1tKwsUh7Q6nN3Z8AamwEPYGDMOJWimCOeI uYmySVQhx2pNdfxRDPTz6GFQL0T5Kg=='
+ - 'omniteck.com. 300 IN RRSIG NSEC 13 2 300 20261218081551 20261214081551 1926 omniteck.com. Ai6SL17V+namfH7UNMz+DkcT0Uua3Q2ftCRhTlSRt9qY41A2nGBEm5V9 NYWN6Gg6AX5Wl/vURBFlFJxzlT3Abg=='
