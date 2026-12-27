@@ -1,19 +1,19 @@
 - type: MESSAGE
  message:
  type: RECURSIVE_RESPONSE
- query_time: !!timestamp 2026-12-26T20:09:11.085Z
- response_time: !!timestamp 2026-12-26T20:09:11.180Z
+ query_time: !!timestamp 2026-12-27T02:14:36.315Z
+ response_time: !!timestamp 2026-12-27T02:14:36.344Z
  message_size: 709b
  socket_family: INET
  socket_protocol: TCP
- response_address: "1.1.1.1"
+ response_address: "1.0.0.1"
  response_port: 443
  query_address: "0.0.0.0"
  query_port: 0
  response_message_data:
  opcode: QUERY
  status: NXDOMAIN
- id: 10690
+ id: 37192
  flags: qr rd ra ad
  QUESTION: 1
  ANSWER: 0
