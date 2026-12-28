@@ -1,19 +1,19 @@
 - type: MESSAGE
  message:
  type: RECURSIVE_RESPONSE
- query_time: !!timestamp 2026-12-28T02:15:52.305Z
- response_time: !!timestamp 2026-12-28T02:15:52.319Z
+ query_time: !!timestamp 2026-12-28T08:15:42.970Z
+ response_time: !!timestamp 2026-12-28T08:15:42.988Z
  message_size: 192b
  socket_family: INET
  socket_protocol: TCP
- response_address: "1.0.0.1"
+ response_address: "1.1.1.1"
  response_port: 443
  query_address: "0.0.0.0"
  query_port: 0
  response_message_data:
  opcode: QUERY
  status: NOERROR
- id: 9265
+ id: 27908
  flags: qr rd ra ad
  QUESTION: 1
  ANSWER: 0
@@ -28,4 +28,4 @@
  - '0mniteck.com. IN SIG'
  AUTHORITY_SECTION:
  - '0mniteck.com. 300 IN NSEC _udp.0mniteck.com. A NS SOA TXT RP AAAA RRSIG NSEC DNSKEY CAA'
- - '0mniteck.com. 300 IN RRSIG NSEC 13 2 300 20261230021552 20261226021552 41738 0mniteck.com. yyicTD6lAtuPncvd60Yxszwp8Rkvaw6Rg9R0AX7BHxU4A3g2FxHOVMyV BM/9v7C4E0CFSAsle3Wh/hCUzTe6Pg=='
+ - '0mniteck.com. 300 IN RRSIG NSEC 13 2 300 20261230081542 20261226081542 41738 0mniteck.com. Qq1F2pWsdAoE5kuPJqlPWrzyN3pA/Ee1z2pp1eo2u4dWjs6wXAALPegp iQ9FfRxcmj67BWhN9qKqRgeDXdK0Tg=='
