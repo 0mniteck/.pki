@@ -1,8 +1,8 @@
 - type: MESSAGE
  message:
  type: RECURSIVE_RESPONSE
- query_time: !!timestamp 2027-01-02T02:13:38.066Z
- response_time: !!timestamp 2027-01-02T02:13:38.122Z
+ query_time: !!timestamp 2027-01-02T08:12:21.895Z
+ response_time: !!timestamp 2027-01-02T08:12:21.959Z
  message_size: 198b
  socket_family: INET
  socket_protocol: TCP
@@ -13,7 +13,7 @@
  response_message_data:
  opcode: QUERY
  status: NOERROR
- id: 38479
+ id: 59889
  flags: qr rd ra ad
  QUESTION: 1
  ANSWER: 0
@@ -28,4 +28,4 @@
  - 'xn--y9aq2bc.com. IN SIG'
  AUTHORITY_SECTION:
  - 'xn--y9aq2bc.com. 300 IN NSEC *.xn--y9aq2bc.com. A NS SOA KEY AAAA RRSIG NSEC DNSKEY CAA'
- - 'xn--y9aq2bc.com. 300 IN RRSIG NSEC 13 2 300 20270104021338 20261231021338 3551 xn--y9aq2bc.com. xo+iXHMGeICMC0jh+BYRHp/TlrJeIK6e1DIJZrMiqPs2QOAM/0b6GyFd PxJg57M5PMSfW02P4ny2elXB5mFnsA=='
+ - 'xn--y9aq2bc.com. 300 IN RRSIG NSEC 13 2 300 20270104081221 20261231081221 3551 xn--y9aq2bc.com. vQGGWVgGGkdsot/ZSUcDTuFoksEOh87DeuMEATtmeZyJxTF+E6S/h8xv rz8wi/dIHFiM0ri64LQaRCpSAN+eZg=='
